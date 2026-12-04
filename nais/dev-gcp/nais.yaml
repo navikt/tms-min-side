@@ -79,6 +79,8 @@ spec:
           namespace: team-esyfo
         - application: dialogmote-microfrontend
           namespace: team-esyfo
+        - application: motebehov-microfrontend
+          namespace: team-esyfo
         - application: meroppfolging-microfrontend
           namespace: team-esyfo
   ingresses:
