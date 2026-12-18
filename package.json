@@ -27,7 +27,7 @@
     "@navikt/astro-logger": "1.0.0",
     "@navikt/ds-css": "8.24.0",
     "@navikt/ds-react": "8.24.0",
-    "@navikt/nav-dekoratoren-moduler": "4.6.1",
+    "@navikt/nav-dekoratoren-moduler": "5.0.0",
     "@navikt/oasis": "4.2.3",
     "astro": "7.4.14",
     "dayjs": "1.11.23",
